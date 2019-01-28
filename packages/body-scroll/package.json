@@ -1,0 +1,18 @@
+{
+  "name": "@igoradamenko/body-scroll",
+  "version": "1.0.0",
+  "description": "Enables and disables scroll on HTML body node.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "scroll",
+    "enable",
+    "disable",
+    "body"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
