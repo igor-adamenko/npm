@@ -1,0 +1,16 @@
+{
+  "name": "@igoradamenko/omit",
+  "version": "1.0.0",
+  "description": "Returns passed object without passed keys.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "object",
+    "omit"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
