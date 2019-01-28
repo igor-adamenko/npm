@@ -1,0 +1,17 @@
+{
+  "name": "@igoradamenko/get-object-path",
+  "version": "1.0.0",
+  "description": "Returns value from object by key-chain, or undefined",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "object",
+    "value",
+    "key-chain"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
