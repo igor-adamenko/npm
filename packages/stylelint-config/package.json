@@ -1,0 +1,24 @@
+{
+  "name": "@igoradamenko/stylelint-config",
+  "version": "1.0.0",
+  "description": "Stylelint configuration for my projects",
+  "dependencies": {
+    "stylelint-order": "^0.7.0",
+    "stylelint-scss": "^2.1.0"
+  },
+  "peerDependencies": {
+    "stylelint": "8.0.0"
+  },
+  "keywords": [
+    "stylelint",
+    "scss",
+    "config",
+    "linting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/stylelint-config.git"
+  },
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
