@@ -2,6 +2,7 @@
   "name": "@igoradamenko/package-name",
   "version": "0.1.0",
   "description": "",
+  "main": "index.js",
   "dependencies": {
   },
   "repository": {
