@@ -1,0 +1,16 @@
+{
+  "name": "@igoradamenko/get-plural",
+  "version": "0.1.0",
+  "description": "Choose correct plural form for passed number from passed form of a word.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "plural",
+    "word"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
