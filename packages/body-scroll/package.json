@@ -1,7 +1,7 @@
 {
   "name": "@igoradamenko/body-scroll",
   "version": "1.0.0",
-  "description": "Enables and disables scroll on HTML body node.",
+  "description": "Enables and disables scroll on HTML body node",
   "main": "index.js",
   "repository": {
     "type": "git",
