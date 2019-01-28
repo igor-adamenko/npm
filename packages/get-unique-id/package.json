@@ -1,0 +1,15 @@
+{
+  "name": "@igoradamenko/get-unique-id",
+  "version": "1.0.0",
+  "description": "Returns unique ID.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "id"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
