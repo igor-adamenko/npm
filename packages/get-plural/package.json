@@ -1,6 +1,6 @@
 {
   "name": "@igoradamenko/get-plural",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Choose correct plural form for passed number from passed form of a word.",
   "main": "index.js",
   "repository": {
