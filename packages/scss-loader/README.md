@@ -1,6 +1,6 @@
 # @igoradamenko/scss-loader
 
-[![npm](https://img.shields.io/npm/v/@igoradamenko/sass-loader.svg)](https://www.npmjs.com/package/@igoradamenko/sass-loader)
+[![npm](https://img.shields.io/npm/v/@igoradamenko/scss-loader.svg)](https://www.npmjs.com/package/@igoradamenko/scss-loader)
 
 It uses [sass-loader](https://github.com/webpack-contrib/sass-loader) inside, and two “preloaders” for it.
 
