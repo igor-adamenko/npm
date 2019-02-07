@@ -1,0 +1,18 @@
+{
+  "name": "@igoradamenko/is-email",
+  "version": "1.0.0",
+  "description": "Checks whether passed string is a valid email or not",
+  "main": "index.js",
+  "dependencies": {
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoradamenko/npm.git"
+  },
+  "keywords": [
+    "regexp",
+    "email"
+  ],
+  "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
+  "license": "MIT"
+}
