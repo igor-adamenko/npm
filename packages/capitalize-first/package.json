@@ -1,7 +1,7 @@
 {
   "name": "@igoradamenko/capitalize-first",
   "version": "1.0.0",
-  "description": "",
+  "description": "Capitalizes first letter of passed string",
   "main": "index.js",
   "dependencies": {
   },
@@ -10,6 +10,9 @@
     "url": "git+https://github.com/igoradamenko/npm.git"
   },
   "keywords": [
+    "string",
+    "capitalize",
+    "uppercase"
   ],
   "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
   "license": "MIT"
