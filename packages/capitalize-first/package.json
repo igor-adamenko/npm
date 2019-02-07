@@ -1,6 +1,6 @@
 {
   "name": "@igoradamenko/capitalize-first",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Capitalizes first letter of passed string",
   "main": "index.js",
   "dependencies": {
