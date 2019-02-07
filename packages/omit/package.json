@@ -1,7 +1,7 @@
 {
   "name": "@igoradamenko/omit",
   "version": "1.0.0",
-  "description": "Returns passed object without passed keys.",
+  "description": "Returns passed object without passed keys",
   "main": "index.js",
   "repository": {
     "type": "git",
