@@ -1,7 +1,7 @@
 {
   "name": "@igoradamenko/get-unique-id",
   "version": "1.0.0",
-  "description": "Returns unique ID.",
+  "description": "Returns unique ID",
   "main": "index.js",
   "repository": {
     "type": "git",
