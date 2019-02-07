@@ -1,6 +1,6 @@
 {
   "name": "@igoradamenko/scss-loader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Webpack SCSS loader for BEM environment",
   "main": "index.js",
   "dependencies": {
