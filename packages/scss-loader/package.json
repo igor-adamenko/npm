@@ -1,7 +1,7 @@
 {
   "name": "@igoradamenko/scss-loader",
   "version": "1.0.0",
-  "description": "",
+  "description": "Webpack SCSS loader for BEM environment",
   "main": "index.js",
   "dependencies": {
     "loader-utils": "1.1.0",
@@ -11,7 +11,12 @@
     "type": "git",
     "url": "git+https://github.com/igoradamenko/npm.git"
   },
-  "keywords": [],
+  "keywords": [
+    "scss",
+    "webpack",
+    "bem",
+    "loader"
+  ],
   "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
   "license": "MIT"
 }
