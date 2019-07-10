@@ -10,6 +10,10 @@
     "url": "git+https://github.com/igoradamenko/npm.git"
   },
   "keywords": [
+    "local storage",
+    "ls",
+    "shim",
+    "safari"
   ],
   "author": "Igor Adamenko <mail@igoradamenko.com> (https://igoradamenko.com)",
   "license": "MIT"
